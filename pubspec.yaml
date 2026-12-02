@@ -1,0 +1,26 @@
+name: salon_booking
+description: Salon booking app (customers, salon owners, admin) - Flutter + Supabase.
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  supabase_flutter: ^2.18.3
+  intl: ^0.20.3
+  image_picker: ^1.2.4
+  shared_preferences: ^2.5.6
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
